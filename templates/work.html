@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% set section = "work" %}
+{% block title %}Work and résumé — {{ site.name }}{% endblock %}
+{% block description %}Projects and experience of {{ site.name }}: data platforms, forecasting and optimisation for airline cargo, and AI-agent tooling.{% endblock %}
+{% block main %}
+<section class="wrap page-head work-head">
+<div>
+<div class="eyebrow">WORK</div>
+<h1>Projects &amp; experience</h1>
+<p>Data platforms, forecasting and optimisation for airline cargo, and AI-agent tooling — built across enterprise, product and freelance work.</p>
+<p class="print-only">{{ site.email }} · {{ site.linkedin | replace("https://", "") }} · {{ site.location }}</p>
+</div>
+{% if has_resume_pdf %}<a class="btn dark" href="{{ root }}resume.pdf">Download résumé (PDF)</a>
+{% else %}<button class="btn dark" type="button" onclick="print()">Print or save résumé</button>{% endif %}
+</section>
+<section class="wrap grid projects" aria-label="Projects">
+{% for p in work.projects %}
+<div class="card project" id="{{ p.id }}">
+<div class="project-top"><span>{{ p.kind }}</span><b>{{ p.metric }}</b></div>
+<h2>{{ p.name }}</h2>
+<p>{{ p.desc }}</p>
+<div class="stack">{{ p.stack }}</div>
+</div>
+{% endfor %}
+</section>
+<section class="wrap block split" id="resume">
+<div class="side">
+<div class="eyebrow">RÉSUMÉ</div>
+<h2>Experience</h2>
+<p>6 years across analytics, data science and data engineering.</p>
+</div>
+<ol class="jobs">
+{% for j in work.jobs %}<li><div><h3>{{ j.role }}</h3><span>{{ j.when }}</span></div><b>{{ j.org }}</b><p>{{ j.what }}</p></li>
+{% endfor %}
+</ol>
+</section>
+<section class="wrap background">
+<div class="card edu"><h2>Education</h2>
+{% for e in work.education %}<div><span><b>{{ e.degree }}</b><br>{{ e.school }}</span><small>{{ e.when }}</small></div>
+{% endfor %}
+</div>
+<div class="card toolkit"><h2>Toolkit</h2>
+<dl>{% for s in work.skills %}<div><dt>{{ s.group }}</dt><dd>{{ s.names }}</dd></div>{% endfor %}</dl>
+</div>
+</section>
+<section class="wrap cta-wrap">
+<div class="cta">
+<div><h2>Have a data problem worth solving?</h2><p>Available for freelance data engineering, ML and GenAI projects.</p></div>
+<div class="actions"><a class="btn paper" href="mailto:{{ site.email }}">Email me</a><a class="btn ghost" href="{{ site.linkedin }}">LinkedIn</a></div>
+</div>
+</section>
+{% endblock %}

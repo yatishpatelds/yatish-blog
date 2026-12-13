@@ -1,0 +1,18 @@
+name: Yatish Patel
+role: Lead Data Scientist
+location: New Delhi, India
+tagline: Data platforms, ML systems and AI agents
+description: Practical write-ups on data engineering, ML in production, optimisation and agentic AI, by Yatish Patel.
+email: yatish.patel.ds@gmail.com
+linkedin: https://linkedin.com/in/yatish-patel
+
+# Where the site is served. Change this if you attach a custom domain.
+url: https://yatishpatelds.github.io/yatish-blog/
+
+# Form endpoint from a newsletter provider (Buttondown, Mailchimp, ...).
+# While empty, the sign-up form is replaced by an RSS / LinkedIn follow box.
+newsletter_action: ""
+newsletter_field: email
+
+# List draft titles publicly under "In the works".
+show_upcoming: true

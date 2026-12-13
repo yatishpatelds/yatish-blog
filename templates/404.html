@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Page not found — {{ site.name }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<section class="wrap page-head not-found">
+<div class="eyebrow">404</div>
+<h1>Page not found</h1>
+<p>The link may be old, or the address mistyped.</p>
+<div class="actions"><a class="btn dark" href="{{ root }}blog/">Read the blog</a><a class="btn light" href="{{ root }}">Go home</a></div>
+</section>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set section = "blog" %}
+{% block title %}Blog — {{ site.name }}{% endblock %}
+{% block main %}
+<section class="wrap page-head">
+<div class="eyebrow">THE BLOG</div>
+<h1>Notes from the pipeline</h1>
+<p>Practical write-ups on data engineering, ML in production, optimisation and agentic AI — with the code and the mistakes left in.</p>
+{% if posts | length > 3 %}
+<div class="filters" id="filters" hidden>
+<div role="group" aria-label="Filter by topic">
+<button type="button" data-filter="" aria-pressed="true">All</button>
+{% for t in topics %}<button type="button" data-filter="{{ t }}" aria-pressed="false">{{ t }}</button>
+{% endfor %}
+</div>
+<div class="search"><label class="sr" for="q">Search posts</label>
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input id="q" type="search" placeholder="Search posts"></div>
+</div>
+<p class="count" id="count" role="status"></p>
+{% endif %}
+</section>
+<section class="wrap" id="posts" aria-label="Posts">
+{% if featured %}
+<a class="featured post-card" href="{{ root }}{{ featured.url }}" data-topic="{{ featured.topic }}" data-text="{{ (featured.title ~ " " ~ featured.dek ~ " " ~ featured.tags | join(" ")) | lower }}">
+<div class="featured-art" aria-hidden="true"><span>● FEATURED</span><code>{{ featured.cover.code | default("") }}</code></div>
+<div class="featured-text">
+<div class="meta">{{ featured.topic | upper }} · {{ featured.date | nice_date }} · {{ featured.minutes }} min read</div>
+<h2>{{ featured.title }}</h2>
+<p>{{ featured.dek }}</p>
+<span class="more">Read article →</span>
+</div>
+</a>
+{% endif %}
+<div class="grid">
+{% for p in posts if p is not sameas featured %}{{ ui.card(p, root, heading="h2") }}{% endfor %}
+</div>
+<p class="empty" id="empty" hidden>No posts match that search yet.</p>
+{% if upcoming %}{{ ui.upcoming_list(upcoming) }}{% endif %}
+</section>
+{{ ui.follow(site, root) }}
+{% endblock %}
+{% block scripts %}{% if posts | length > 3 %}<script src="{{ root }}blog.js" defer></script>{% endif %}{% endblock %}

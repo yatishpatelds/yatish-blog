@@ -1,0 +1,86 @@
+stats:
+  - {value: 6 yrs, label: in data science & engineering}
+  - {value: 10M+, label: records processed daily by my pipelines}
+  - {value: 10+, label: airline clients on a live pricing model}
+  - {value: +18%, label: network revenue from an LP optimiser}
+
+services:
+  - name: Data Engineering
+    text: Kafka, PySpark, Airflow, Trino, MinIO — lakes, warehouses and real-time streams.
+  - name: Machine Learning
+    text: Forecasting, pricing, segmentation and optimisation with XGBoost, TensorFlow, Prophet and PuLP.
+  - name: MLOps
+    text: Docker, RKE2 Kubernetes, CI/CD, model versioning and Celery retraining schedulers.
+  - name: GenAI & Agents
+    text: LangChain, LangGraph, RAG, vector databases and local LLMs with Ollama.
+
+projects:
+  - id: zistats
+    kind: AI PLATFORM
+    metric: In progress
+    name: ZiStats
+    desc: "AI-agent data science platform: connect a source, let agents build preprocessing pipelines, get auto EDA with hypothesis tests, then train, deploy and retrain models."
+    stack: LangGraph · LangChain · Polars · PySpark · FastAPI · Celery · React
+  - id: unified-data-hub
+    kind: DATA PLATFORM
+    metric: −40% processing
+    name: Superset Pro — Unified Data Hub
+    desc: Enterprise data lake and warehouse hub with real-time federated querying and self-service Superset Pro dashboards.
+    stack: Kafka · PySpark · Airflow · Trino · MinIO
+  - id: kafka-control-panel
+    kind: STREAMING
+    metric: Full-stack
+    name: Kafka Control Panel
+    desc: "Stream management platform: monitor topics, consumer groups and live messages; manage offsets and lag through REST."
+    stack: Kafka · Flink · FastAPI · React · Docker
+  - id: network-optimizer
+    kind: OPTIMISATION
+    metric: +18% revenue
+    name: Network Optimizer
+    desc: Linear programming model that maximises airline network revenue and capacity use across 50+ routes and sets minimum shipment rates.
+    stack: Python · PuLP · NumPy · Pandas
+  - id: demand-forecaster
+    kind: FORECASTING
+    metric: 70% accuracy
+    name: Demand Forecaster
+    desc: Time-series and ML ensemble for cargo demand, plus no-show predictions that drive overbooking strategy.
+    stack: ARIMA · FB-Prophet · TensorFlow · Statsmodels
+  - id: route-optimizer
+    kind: ROUTING
+    metric: Real-time
+    name: Suggestive Route Optimizer
+    desc: Dijkstra-based routing with priority queues and live booking data to suggest cost-minimised cargo routes.
+    stack: Python · Dijkstra · Priority Queue · NumPy
+
+jobs:
+  - role: Lead Data Scientist
+    org: VARAISYS Pvt. Ltd., Noida
+    when: Aug 2025 – Present
+    what: Architected Superset Pro platform automating EDA/ETL across 5+ projects (−40% processing time); designed the Unified Data Hub (−35% data access latency).
+  - role: Data Scientist
+    org: VARAISYS Pvt. Ltd., Noida
+    when: Feb 2025 – Aug 2025
+    what: Automated EDA/ETL workflows processing 10M+ records daily, cutting manual prep by 60%.
+  - role: Senior Data Analyst / Data Scientist
+    org: Cargo Flash Infotech, Gurugram
+    when: Jul 2022 – Jan 2025
+    what: Deployed an ML rate-selection model into a live airline reservation system (+25% revenue accuracy, 10+ airlines); route analytics cut operating costs 15%.
+  - role: Data Analyst / Data Scientist
+    org: Cargo Flash Infotech, Gurugram
+    when: Mar 2021 – Jun 2022
+    what: Cargo demand forecasting across 50+ routes; PuLP model raised network revenue 18%; real-time profitability evaluator for 500+ bookings/day.
+  - role: Data Analyst
+    org: Scimox Product and Services, Lucknow
+    when: Jul 2020 – Dec 2020
+    what: Built 3 ML models (+30% forecast accuracy) and Power BI dashboards that halved manual reporting.
+
+education:
+  - {degree: M.Sc. Statistics, school: University of Delhi, when: 2018 – 2020}
+  - {degree: B.Sc. Statistics, school: University of Delhi, when: 2015 – 2018}
+
+skills:
+  - {group: BIG DATA, names: "Kafka, PySpark, Airflow, Trino/Presto, Superset Pro, MinIO, HDFS"}
+  - {group: ML, names: "Scikit-learn, TensorFlow, Keras, XGBoost, LightGBM, ARIMA, SARIMA, Prophet"}
+  - {group: AI / LLM, names: "LangChain, LangGraph, Ollama, OpenAI API, RAG, vector databases"}
+  - {group: MLOPS, names: "Docker, Kubernetes (RKE2), Linux, Git, CI/CD, Celery, FastAPI"}
+  - {group: DATA & BI, names: "Python, SQL, PostgreSQL, MSSQL, Azure, Power BI, Polars, PuLP"}
