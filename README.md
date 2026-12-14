@@ -1,14 +1,16 @@
 # yatish-blog
 
-Personal site and blog. Markdown and YAML in, static HTML out, deployed to GitHub Pages.
+Personal site and blog. Next.js, with posts in Markdown, exported as static files to GitHub Pages.
 
 ## Run it
 
+Needs Node 22 or newer ([nodejs.org](https://nodejs.org)).
+
 ```sh
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python build.py --serve            # http://localhost:8000
-.venv/bin/python build.py --serve --drafts   # with drafts as full pages
+npm install
+npm run dev          # http://localhost:3000
+npm run dev:drafts   # with drafts as full pages
+npm run build        # static site in out/
 ```
 
 ## Write a post
@@ -33,11 +35,11 @@ While `show_upcoming` is on, draft titles are listed publicly under "In the work
 
 - `content/site.yaml`: URL, contact details, newsletter endpoint
 - `content/work.yaml`: projects, jobs, skills, home-page stats
-- `static/resume.pdf`: add this file and the Work page links to it; otherwise it offers a print version
+- `public/resume.pdf`: add this file and the Work page links to it; otherwise it offers a print version
 
 ## Deploy
 
 In the GitHub repo, set **Settings → Pages → Source** to **GitHub Actions**. Every push to `main` then
-builds and publishes. The build fails on broken internal links.
+type-checks, builds and publishes.
 
 Fonts (Inter, Space Grotesk, JetBrains Mono) are self-hosted under the SIL Open Font License.
