@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
+import { siteUrl } from "./site-url";
 
 const read = <T>(file: string) => parse(readFileSync(`content/${file}`, "utf8")) as T;
 
@@ -27,7 +28,7 @@ export type Work = {
 };
 
 export const site = read<Site>("site.yaml");
-site.url = site.url.replace(/\/*$/, "/");
+site.url = siteUrl(site.url).href;
 
 export const work = read<Work>("work.yaml");
 export const hasResumePdf = existsSync("public/resume.pdf");

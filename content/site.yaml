@@ -6,7 +6,7 @@ description: Practical write-ups on data engineering, ML in production, optimisa
 email: yatish.patel.ds@gmail.com
 linkedin: https://linkedin.com/in/yatish-patel
 
-# Where the site is served. Change this if you attach a custom domain.
+# Where the GitHub Pages build is served. The Vercel build uses SITE_URL in vercel.json instead.
 url: https://yatishpatelds.github.io/yatish-blog/
 
 # Form endpoint from a newsletter provider (Buttondown, Mailchimp, ...).

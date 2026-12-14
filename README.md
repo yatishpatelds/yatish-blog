@@ -39,6 +39,9 @@ While `show_upcoming` is on, draft titles are listed publicly under "In the work
 
 ## Deploy
 
+**Vercel** serves https://yatishpatel.com and publishes every push to `main`. The domain is set in `vercel.json`.
+
+**GitHub Pages** (optional second copy):
 In the GitHub repo, set **Settings → Pages → Source** to **GitHub Actions**. Every push to `main` then
 type-checks, builds and publishes.
 
